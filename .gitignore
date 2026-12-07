@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+.venv/
+
+# macOS and VS Code
+.DS_Store
+.vscode/
+
+# Secrets and environment variables
+.env
+
+# MySQL database backups and exports
+*.sql
+*.sql.gz
+*.dump
+
+# SQLite
+db.sqlite3
+db.sqlite3-*
